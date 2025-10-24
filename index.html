@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookhelf App</title>
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <header>
+      <head>
+        <h1>Bookshelf App</h1>
+      </head>
+    </header>
+
+    <main>
+      <section class="addBook">
+        <div class="title-addBook">
+          <h2>Tambahkan Buku Baru</h2>
+        </div>
+        <form class="form-addBook" id="formBook">
+          <div class="form-group">
+            <label for="title"> Judul </label>
+            <input type="text" name="title" id="inputTitle" required/>
+          </div>
+          <div class="form-group">
+            <label for="author">Penulis</label>
+            <input type="text" name="author" id="inputAuthor" required/>
+          </div>
+          <div class="form-group">
+            <label for="year">Tahun</label>
+            <input type="number" name="year" id="inputYear" required/>
+          </div>
+          <div class="form-group" id="checkbox">
+            <label for="completed">Selesai dibaca</label>
+            <input type="checkbox" name="completed" id="inputCompleted"/>
+          </div>
+          <div class="form-group">
+            <button type="submit" id="buttonAddBook">
+              Masukan ke dalam rak
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section class="searchBook">
+        <div class="title-searchBook">
+          <h2>Cari Buku</h2>
+        </div>
+        <form class="form-searchBook" id="searchBook">
+          <div class="form-group">
+            <label for="title">Judul</label>
+            <input type="text" name="title" id="inputTitleSearchBook" />
+          </div>
+          <div class="form-group">
+            <button type="submit" id="buttonSearchBook">Cari</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="bookShelf">
+        <div class="container-uncompleted">
+          <div class="title-uncompleted">
+            <h2>Belum Selesai Dibaca</h2>
+          </div>
+          <div class="uncompletedBookList" id="uncompletedBookList">
+            <!-- <div class="container">
+              <div class="container-text">
+                <h3>Judul : judul 1</h3>
+                <p>Penulis: Penulis 1</p>
+                <p>Tahun : Year</p>
+              </div>
+              <div class="button-group">
+                <button class="blue">Selesai dibaca</button>
+                <button class="red">Hapus buku</button>
+                <button>Edit buku</button>
+              </div>
+            </div> -->
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <section class="bookShelf">
+         <div class="container-completed">
+          <div class="title-completed">
+            <h2>Selesai Dibaca</h2>
+          </div>
+          <div class="completedBookList" id="completedBookList">
+            <!-- <div class="container">
+              <div class="container-text">
+                <h3>Judul : judul 2</h3>
+                <p>Penulis: Penulis 2</p>
+                <p>Tahun : Year</p>
+              </div>
+              <div class="button-group">
+                <button class="blue">Belum selesai dibaca</button>
+                <button class="red">Hapus buku</button>
+                <button>Edit buku</button>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Bookshelf App || &copy; 2025</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
